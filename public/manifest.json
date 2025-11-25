@@ -1,0 +1,9 @@
+{
+  "short_name": "Glide Path Sim",
+  "name": "Aircraft Glide Path Simulator",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0ea5e9",
+  "background_color": "#ffffff"
+}
